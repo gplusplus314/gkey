@@ -9,7 +9,7 @@ manifest:
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: 6e2ef41e022d555b10f116e395832913f71717b3  # main
+      revision: 4dd95d7840eb3d5a3f59bb29fbf1ab054715ef85  # main
       import: app/west.yml
   self:
     path: config

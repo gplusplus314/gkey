@@ -14,8 +14,8 @@ parse_config:
 
     combo_tab_v:  {s: 0.33}
     combo_semi_v: {s: 0.33}
-    combo_alt_a_l: {s: 0.33}
-    combo_alt_o_r: {s: 0.33}
+    combo_alt_o_l: {s: 0.33}
+    combo_alt_a_r: {s: 0.33}
 
     combo_tab_v: {hidden: true}
     combo_semi_v: {hidden: true}

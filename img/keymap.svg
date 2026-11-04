@@ -328,11 +328,11 @@ path.combo {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="136" y="108" width="28" height="26" class="combo"/>
-<text x="150" y="121" class="combo tap">A</text>
+<text x="150" y="121" class="combo tap">O</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="571" y="108" width="28" height="26" class="combo"/>
-<text x="585" y="121" class="combo tap">O</text>
+<text x="585" y="121" class="combo tap">A</text>
 </g>
 </g>
 </g>
@@ -528,11 +528,11 @@ path.combo {
 </g>
 <g class="combo combopos-13">
 <rect rx="6" ry="6" x="136" y="108" width="28" height="26" class="combo"/>
-<text x="150" y="121" class="combo tap">A</text>
+<text x="150" y="121" class="combo tap">O</text>
 </g>
 <g class="combo combopos-14">
 <rect rx="6" ry="6" x="571" y="108" width="28" height="26" class="combo"/>
-<text x="585" y="121" class="combo tap">O</text>
+<text x="585" y="121" class="combo tap">A</text>
 </g>
 </g>
 </g>
@@ -1185,7 +1185,7 @@ path.combo {
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="571" y="108" width="28" height="26" class="combo"/>
-<text x="585" y="121" class="combo tap">O</text>
+<text x="585" y="121" class="combo tap">A</text>
 </g>
 </g>
 </g>
@@ -1357,7 +1357,7 @@ path.combo {
 </g>
 <g class="combo combopos-6">
 <rect rx="6" ry="6" x="571" y="108" width="28" height="26" class="combo"/>
-<text x="585" y="121" class="combo tap">O</text>
+<text x="585" y="121" class="combo tap">A</text>
 </g>
 </g>
 </g>

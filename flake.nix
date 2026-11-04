@@ -32,7 +32,7 @@
         "_defconfig"
       ];
 
-      zephyrDepsHash = "sha256-WxYxNWBxm9zv5LFtr/l0AzudvKl3VtRadz75vcQxTwg=";
+      zephyrDepsHash = "sha256-FhIa9X+JNwUyQMf+WtyPD5i+Qbyvcv6V9eRLYGZ+DK0=";
     in
     {
       packages = forAllSystems (
@@ -58,7 +58,7 @@
             name = "gkey_vibraphone";
             inherit src westDeps zephyrDepsHash;
 
-            board = "nice_nano";
+            board = "nice_nano//zmk";
             shield = "gkey_vibraphone_%PART%";
 
             meta = {
@@ -72,7 +72,7 @@
             name = "gkey_vibraphone-settings-reset";
             inherit src westDeps zephyrDepsHash;
 
-            board = "nice_nano";
+            board = "nice_nano//zmk";
             shield = "settings_reset";
 
             meta = {
