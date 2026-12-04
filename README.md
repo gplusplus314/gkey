@@ -3,8 +3,10 @@
 I enjoy, use, and rely on custom, ergonomic, programmable keyboards. Welcome to
 a glimpse of my madness.
 
-My keyboard flow pairs well with
-[gnix](https://github.com/gplusplus314/gnix).
+My keyboard is designed to work well with:
+- [gnix](https://github.com/gplusplus314/gnix), my dotfiles.
+- [gspace](https://github.com/gplusplus314/gspace), my custom tiling window
+  manager (macOS).
 
 ## Vibraphone
 
